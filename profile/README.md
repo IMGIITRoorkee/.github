@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/1070632?s=280" width="140" alt="IMG logo">
-</p>
-
 <h1 align="center">Information Management Group</h1>
 
 <p align="center">
