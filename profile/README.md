@@ -59,12 +59,14 @@ Chakra is our content management system. Departments and centres build pages fro
 
 | Repository | What it is |
 | --- | --- |
-| chakra-frontend | The Next.js editor where pages are composed |
-| chakra-backend | Permissions, file management and publishing |
-| chakra-core | The Scala transpiler that turns a page's XML into HTML |
+| [chakra-docker](https://github.com/IMGIITRoorkee/chakra-docker) | The local setup guide and Docker stack, the place to start |
+| [chakra-frontend](https://github.com/IMGIITRoorkee/chakra-frontend) | The Next.js editor where pages are composed |
+| [chakra-backend](https://github.com/IMGIITRoorkee/chakra-backend) | The Django API: permissions, file management and publishing |
+| [chakra-core](https://github.com/IMGIITRoorkee/chakra-core) | The Scala transpiler that turns a page's XML into HTML |
 | [chakra-library](https://github.com/IMGIITRoorkee/chakra-library) | HTML, CSS and JS of the institute's UI kit |
-| [chakra-docker](https://github.com/IMGIITRoorkee/chakra-docker) | Dockerised setup |
 
 ## Contributing
 
 Pick a repository, read its README and open an issue or a pull request.
+
+The Chakra repositories are taking part in MergeFest 2026: look for issues labelled `easy`, `medium` or `hard`, and read the repository's CONTRIBUTING guide to claim one.
