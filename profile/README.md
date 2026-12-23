@@ -68,5 +68,3 @@ Chakra is our content management system. Departments and centres build pages fro
 ## Contributing
 
 Pick a repository, read its README and open an issue or a pull request.
-
-The Chakra repositories are taking part in MergeFest 2026: look for issues labelled `easy`, `medium` or `hard`, and read the repository's CONTRIBUTING guide to claim one.
